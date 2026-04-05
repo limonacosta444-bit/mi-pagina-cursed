@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>MI PAGINA XD</title>
+  <style>
+    body {
+      background: linear-gradient(to right, red, yellow, lime, cyan);
+      font-family: Comic Sans MS;
+      text-align: center;
+      animation: fondo 2s infinite alternate;
+    }
+
+    @keyframes fondo {
+      0% { background-color: red; }
+      100% { background-color: blue; }
+    }
+
+    h1 {
+      font-size: 50px;
+      color: purple;
+      text-shadow: 5px 5px black;
+    }
+
+    button {
+      font-size: 25px;
+      padding: 15px;
+      margin: 10px;
+      background-color: black;
+      color: white;
+      cursor: pointer;
+    }
+
+    .cara {
+      font-size: 40px;
+      margin: 10px;
+    }
+
+    .mover {
+      position: absolute;
+      animation: mover 2s infinite alternate;
+    }
+
+    @keyframes mover {
+      from { left: 0px; }
+      to { left: 80%; }
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>BIENVENIDO A MI PAGINA XD</h1>
+<p>hecha con 0 ganas y mucho caos</p>
+
+<div class="cara">:v :) >:( XD</div>
+
+<button onclick="noClick()">NO HAGAS CLICK</button>
+<button onclick="colorLoco()">BOTON MISTERIOSO</button>
+
+<p id="mensaje"></p>
+
+<div class="mover">🔥🔥🔥</div>
+
+<script>
+
+function noClick() {
+  document.getElementById("mensaje").innerText = "TE DIJE QUE NO >:(";
+  document.body.style.backgroundColor = "black";
+}
+
+function colorLoco() {
+  let colores = ["red", "blue", "green", "purple", "orange"];
+  let random = colores[Math.floor(Math.random() * colores.length)];
+  document.body.style.backgroundColor = random;
+}
+
+setInterval(() => {
+  document.title = "NO MIRES ACA XD";
+}, 1000);
+
+</script>
+
+</body>
+</html>
